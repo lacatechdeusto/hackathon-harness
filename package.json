@@ -1,0 +1,16 @@
+{
+  "name": "hackathon-harnezz",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace @hackathon/api && npm run build --workspace @hackathon/web",
+    "dev:api": "npm run dev --workspace @hackathon/api",
+    "dev:web": "npm run dev --workspace @hackathon/web"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  }
+}
